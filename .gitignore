@@ -1,0 +1,7 @@
+node_modules/
+foodexpress.db
+foodexpress.db-shm
+foodexpress.db-wal
+outbox/
+public/uploads/*
+!public/uploads/.gitkeep
